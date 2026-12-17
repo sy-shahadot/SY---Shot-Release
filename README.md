@@ -2,7 +2,7 @@
 
 Smart screenshots for Android. Tap the icon or the Quick Settings tile, select an area, then Copy, Share, Save, Edit, Pin to screen or Extract text.
 
-**Latest version:** v1.0.15 · **Android:** 8.0 or newer · No ads, no tracking, no internet permission.
+**Latest version:** v1.0.27 · **Android:** 8.0 or newer · No ads, no tracking, internet only for in-app updates.
 
 
 
